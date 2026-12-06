@@ -10,6 +10,8 @@ import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.HardwareMap;
 import com.qualcomm.robotcore.hardware.Servo;
 
+import org.firstinspires.ftc.robotcore.external.Telemetry;
+
 @TeleOp(name = "Spinner")
 public class Spinner extends OpMode {
     private DcMotor dcmIN = null;
@@ -40,12 +42,13 @@ public class Spinner extends OpMode {
         // Different speed for different balls. A -> pollen, B -> Nectar
         dcmIN.setPower(1);
         if(isPollen){
-            dcmOut.setPower(0.8);
+
+            dcmOut.setPower(0.7);
         }
         else{
-            dcmOut.setPower(1);
+            dcmOut.setPower(10);
         }
-
+        telemetry.addData("pollen", isPollen);
 
         if(gamepad1.yWasPressed()) {
             mode = !mode;
@@ -69,6 +72,7 @@ public class Spinner extends OpMode {
 
             }
             servo.setPosition(pos);
+            telemetry.addData("pos", pos);
         }
 
     }
