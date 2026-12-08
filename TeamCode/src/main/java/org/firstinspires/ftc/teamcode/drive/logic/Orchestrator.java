@@ -69,6 +69,12 @@ public class Orchestrator {
         if (d.newPath && d.type != DriveStage.TARGET_NONE) {
             // build the path to (d.x, d.y) here, later
         }
+
+        // Did we shoot? TODO: work out detection mechanism with launcher
+        if(true){
+            drive.clearRoute();
+            held = 0;
+        }
     }
 
 }
