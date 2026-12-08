@@ -2,16 +2,14 @@ package org.firstinspires.ftc.teamcode.Auto;
 
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
+import com.seattlesolvers.solverslib.command.CommandOpMode;
+import com.seattlesolvers.solverslib.command.SubsystemBase;
 
 @Autonomous
-public class FirstAuto extends OpMode {
-    @Override
-    public void init() {
-
-    }
+public class FirstAuto extends CommandOpMode {
 
     @Override
-    public void loop() {
+    public void initialize() {
 
     }
 }
