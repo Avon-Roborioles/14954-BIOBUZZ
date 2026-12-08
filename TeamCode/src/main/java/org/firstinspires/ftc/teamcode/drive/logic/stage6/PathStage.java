@@ -15,4 +15,9 @@ package org.firstinspires.ftc.teamcode.drive.logic.stage6;
  *   navigate around the obstacle.
  */
 public class PathStage {
+    // Selectionstage select() returns the balls to collect, in drive order
+    // e.g., [x, y, heading]
+
+    // Drivestage Decision returns type(see script), x,y, newpath(route replanned?).
+    // e.g., [1, x, y, true]
 }

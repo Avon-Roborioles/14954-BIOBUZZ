@@ -1,12 +1,14 @@
-package org.firstinspires.ftc.teamcode.Auto.Examples;
+package org.firstinspires.ftc.teamcode.drive.Auto.Examples;
 
 import com.pedropathing.api.PoseFactory;
 import com.pedropathing.follower.Follower;
 import com.pedropathing.math.Pose;
+import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 
-import org.firstinspires.ftc.teamcode.pedro.Constants;
+import org.firstinspires.ftc.teamcode.drive.pedro.Constants;
 
+@Autonomous(name = "ExampleAuto")
 public class ExampleAuto extends OpMode {
     private Follower follower;
     private final PoseFactory p = PoseFactory.degrees();
