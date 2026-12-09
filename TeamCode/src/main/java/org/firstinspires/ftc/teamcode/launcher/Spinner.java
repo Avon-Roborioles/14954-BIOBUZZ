@@ -18,7 +18,7 @@ public class Spinner extends OpMode {
     private DcMotor dcmOut = null;
     private Servo servo = null;
     // Switch servo modes
-    boolean mode = false;
+    boolean mode = false;00
     // D-pad servo control
     double pos = 0.00;
 
@@ -35,15 +35,15 @@ public class Spinner extends OpMode {
         // A -> pollen, B -> Nectar
         if(gamepad1.aWasPressed()){
             isPollen = true;
-            telemetry.addData("pollen", "");
+            telemetry.addData("A was pressed", "");
         }
         if(gamepad1.dpad_left){
-            isPollen = false;
-            telemetry.addData("pollen", "");
+            servo.setPosition(0.00);
+            telemetry.addData("D left was pressed", "");
         }
         if(gamepad1.aWasPressed()){
             isPollen = true;
-            telemetry.addData("pollen", isPollen);
+            telemetry.addData("A was pressed", "");
         // Different speed for different balls. A -> pollen, B -> Nectar
         dcmIN.setPower(1);
         if(isPollen){
