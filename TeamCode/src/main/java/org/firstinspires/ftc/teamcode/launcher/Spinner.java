@@ -35,18 +35,25 @@ public class Spinner extends OpMode {
         // A -> pollen, B -> Nectar
         if(gamepad1.aWasPressed()){
             isPollen = true;
+            telemetry.addData("pollen", "");
         }
-        if(gamepad1.bWasPressed()){
+        if(gamepad1.dpad_left){
             isPollen = false;
+            telemetry.addData("pollen", "");
         }
+        if(gamepad1.aWasPressed()){
+            isPollen = true;
+            telemetry.addData("pollen", isPollen);
         // Different speed for different balls. A -> pollen, B -> Nectar
         dcmIN.setPower(1);
         if(isPollen){
 
             dcmOut.setPower(0.7);
+            telemetry.addData("pollen", dcmOut.getPower());
         }
         else{
-            dcmOut.setPower(10);
+            dcmOut.setPower(.9);
+            telemetry.addData("power", dcmOut.getPower());
         }
         telemetry.addData("pollen", isPollen);
 
@@ -65,10 +72,12 @@ public class Spinner extends OpMode {
             //
             if(gamepad1.dpad_up){
                 pos += .1;
+                telemetry.addData("pollen", isPollen);
             }
             //
             if(gamepad1.dpad_down){
                 pos -= .1;
+                telemetry.addData("pollen", isPollen);
 
             }
             servo.setPosition(pos);
